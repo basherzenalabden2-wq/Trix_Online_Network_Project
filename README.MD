@@ -24,7 +24,6 @@ Designed to demonstrate low-level client-server networking, concurrent request h
 | `results.js` | Client-side logic for fetching and rendering match results |
 | `style.css` | Responsive styling for the game table and results views |
 | `results.json` | Persistent JSON storage for completed matches |
-| `تحليل-المشروع.md` | Detailed Arabic technical analysis and architecture documentation |
 
 ## Getting Started
 
